@@ -1,0 +1,166 @@
+/* for navigation */
+nav 
+{
+background: #1f1f1f;
+padding: 15px;
+text-align: center;
+}
+nav a
+{
+color: white;
+text-decoration: none;
+margin: 0 20px;
+font-size: 18px;
+font-weight: bold;
+  text-align: center;
+}
+nav a:hover
+{
+color: skyblue;
+}
+/* Home Page section Same as Lesson Gallery Page section*/
+h1
+{
+  text-align: center;
+}
+body
+{
+  background: skyblue;
+}
+section 
+{
+   width: 80%;
+   margin: 30px auto;
+   background: white;
+   padding: 25px;
+   border-radius: 10px;
+   box-shadow: 0 0 10px rgba(0,0,0,0.1);
+   text-align: center;
+}
+.profile-pic-container
+{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 1rem auto;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+.profile-pic-container img 
+{
+    width: 100%;
+    height: auto;
+    display: block;
+}
+/* For Footer section */
+footer 
+{
+    background-color: #1f1f1f;
+    color: #fff;
+    text-align: center;
+    padding: 1rem 0;
+    margin-top: 1rem; /* Add some space between the main content and the footer */
+}
+
+/* Skills page section*/
+#skills h2 
+{
+    color: #1f1f1f;
+    margin-bottom: 1rem;
+}
+
+.skill-category
+{
+    margin-bottom: 1.5rem;
+}
+
+.skill-category h3 {
+    color: #1f1f1f;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 0.5rem;
+}
+
+.skill-category ul 
+{
+    list-style: none;
+    padding: 0;
+}
+
+.skill-category li 
+{
+    margin: 0.5rem 0;
+}
+
+/* Contact Me Page section */
+#contact h2 
+{
+    color: #1f1f1f;
+    margin-bottom: 1rem;
+}
+
+.contact-info
+{
+    margin-bottom: 1.5rem;
+}
+
+#contactForm
+{
+    display: flex;
+    flex-direction: column;
+}
+
+#contactForm label
+{
+    margin-top: 0.5rem;
+    color: #555;
+}
+
+#contactForm input,
+#contactForm textarea 
+{
+    padding: 0.75rem;
+    margin-top: 0.3rem;
+    margin-bottom: 1rem;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+#contactForm textarea
+{
+    resize: vertical;
+}
+
+#contactForm button 
+{
+    background-color: #5cb85c; 
+    color: white;
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#contactForm button:hover 
+{
+    background-color: #4cae4c;
+}
+
+/* Animation for Clicks */
+.lesson-list li:active,
+#contactForm button:active 
+{
+    transform: scale(0.95);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+
+
+
+
+
+  
